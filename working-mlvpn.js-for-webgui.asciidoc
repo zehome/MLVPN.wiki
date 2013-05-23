@@ -1,6 +1,6 @@
 I didnt know where to put this, so I made a wiki page.
 
-Here is the mlvpn.js with barmeter and download working too. Dont forget to change the satus url at top
+Here is the mlvpn.js with barmeter and download working too. Dont forget to change the status url at top
 
 .mlvpn.js
 [source,javascript]
