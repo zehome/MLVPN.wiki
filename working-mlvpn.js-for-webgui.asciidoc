@@ -5,7 +5,7 @@ Here is the mlvpn.js with barmeter and download working too. Dont forget to chan
 .mlvpn.js
 [source,javascript]
 ----
-var url = "http://192.168.1.93:1040/status";
+var url = "http://127.0.0.1:1040/status";
 var bwchart;
 var bwchart_updateTimer;
 var bwchart_maxpoints = 100;
